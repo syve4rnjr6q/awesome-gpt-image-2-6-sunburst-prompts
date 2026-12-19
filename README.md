@@ -36,7 +36,7 @@ GPT Image 2.6 Sunburst is OpenAI GPT Image 2.6 Sunburst variant with vivid light
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-18
+- Last updated: 2026-12-19
 - apimart.ai/model/gpt-image-2-6-sunburst
 
 ## Browse by Category
